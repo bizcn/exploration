@@ -9,7 +9,7 @@
   "node": "v22.23.2",
   "pnpm": "pnpm/10.18.3 npm/? node/v22.23.2 win32 x64",
   "lockfileSha256": "8143ab9e25b0be608a302174d6a0f18616a661f2ff39c84309b65fa4041344df",
-  "generatedAt": "2026-12-04T03:59:14.785Z",
+  "generatedAt": "2026-12-04T04:51:46.869Z",
   "pages": 782,
   "indexablePages": 782,
   "searchDocuments": 698,
@@ -3762,8 +3762,8 @@
     },
     {
       "path": "en/stories/dutch-east-india-company-en/index.html",
-      "bytes": 61775,
-      "sha256": "db40041e76dddab06e7044307ee83c3f5c8c7ba5b356fbdb98fc5ab07ce718e8"
+      "bytes": 61783,
+      "sha256": "ea1b0a7d422297ed9e3c6dc29d46a16f93df3107eb7f1c6f0b265ced65c2257d"
     },
     {
       "path": "en/stories/east-india-company-en/index.html",
@@ -3867,8 +3867,8 @@
     },
     {
       "path": "en/stories/manila-silver-en/index.html",
-      "bytes": 39760,
-      "sha256": "2f97e8f23896ff918d8ff3bc3332bb8cd6efa72e31f884022972064ade12e779"
+      "bytes": 39768,
+      "sha256": "cc549d26b18ab781aa32ce61345162e46d902275731bba65f0312c6768566469"
     },
     {
       "path": "en/stories/mughal-revenue-system-en/index.html",
@@ -5507,8 +5507,8 @@
     },
     {
       "path": "stories/dutch-east-india-company-zh/index.html",
-      "bytes": 60454,
-      "sha256": "7ef568c01a8a3b92d0e86c6ff6a2b0929aa19cc42f5c294b9e35c6702472bfc2"
+      "bytes": 60459,
+      "sha256": "5ab1c81a3e0188b7a8b6603928d18e55a2cc29558e78bfaaf31b12d22d03fe95"
     },
     {
       "path": "stories/east-india-company-zh/index.html",
@@ -5612,8 +5612,8 @@
     },
     {
       "path": "stories/manila-silver-zh/index.html",
-      "bytes": 38816,
-      "sha256": "1b77e29497d4e5e129cba86c2b11a604053c3d6df8263b2e1e57a8f9a0b18d82"
+      "bytes": 38821,
+      "sha256": "d6753bf8e80bf5dd2fe6992130d2969a0cc5031de4b58fd876df3cc683f9ecd6"
     },
     {
       "path": "stories/mughal-revenue-system-zh/index.html",
@@ -5663,7 +5663,7 @@
     {
       "path": "sw.js",
       "bytes": 2750,
-      "sha256": "1ebc3e182ffb0c126761dda8c45474c224e126a620ef3335833ebf8d7d5b86b9"
+      "sha256": "193078ec4e80f6c83b32334449fdc1167d8a37e9d9cb307de0b909bcc86a3e8a"
     },
     {
       "path": "world/index.html",
